@@ -78,3 +78,7 @@ Download the intake for `python -m creator_link_kit.agency intake.json --output 
 Open [inspect.html](inspect.html) to review a URL that already shipped. Inspect stays client-side, writes no history, and does not fetch the destination.
 
 Run `npm test` (Node 22+) for the original single-link tests, batch regressions, and inspect regressions. Pages deployment waits for tests and uploads only site assets.
+
+## Built by Neil Fox Agency
+
+UTM Builder is built and maintained by [Neil Fox Agency](https://neilfoxagency.com/youtube-sponsorship-agency), a YouTube creator partnerships agency for consumer brands. If you use UTM links to track sponsorship placements, our guide on [measuring YouTube sponsorship results](https://neilfoxagency.com/resources/measure-youtube-sponsorship-results) covers what to track and how to read the numbers.
